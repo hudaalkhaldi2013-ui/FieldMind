@@ -49,6 +49,7 @@ agents/     YAML definitions of the three agents
 tools/      fieldmind_tools.py (12 @tool functions), c04_data.py (synthetic data), test_tools.py
 data/       synthetic CSV/JSON data for segment C-04 and expected outcomes
 app/        FieldMind_App.html (self-contained app, offline demo mode)
+live/       index.html (same app with the live watsonx Orchestrate agent embedded)
 ibm_bob/    the project brief and prompts we used with IBM Bob
 docs/       final presentation (PDF)
 ```
@@ -83,6 +84,10 @@ orchestrate agents deploy --name maintenance_decision_agent
 ```
 
 Never commit an API key. Clear the terminal after entering it.
+
+## Live app with the agent chat
+
+`live/index.html` is the same app with the deployed watsonx Orchestrate agent embedded in the "Agents at work" section. Published with GitHub Pages at `https://<github-user>.github.io/FieldMind/live/`. The live chat works while the Orchestrate instance is active; `app/FieldMind_App.html` always works offline.
 
 ## Open the app
 
