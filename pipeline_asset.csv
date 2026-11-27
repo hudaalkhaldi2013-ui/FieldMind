@@ -1,0 +1,2 @@
+asset_id,line_id,line_length_km,segment_length_km,service,diameter_in,material,nominal_wall_mm,min_required_wall_mm,commissioned,next_planned_inspection,planned_inspection_interval_years,consequence_category
+C-04,A,80,10,Crude oil,24,Carbon steel (API 5L X52),9.53,4.5,2008,2030-03-01,4,High (assumed)

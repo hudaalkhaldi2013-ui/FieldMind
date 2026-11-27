@@ -1,0 +1,13 @@
+location_id,asset_id,kp_in_segment_km,description
+L-01,C-04,0.5,Launcher / above ground
+L-02,C-04,1.5,Buried
+L-03,C-04,2.6,"Buried, high-stress bend"
+L-04,C-04,3.7,Buried
+L-05,C-04,4.6,Road crossing
+L-06,C-04,5.3,Buried
+L-07,C-04,6.1,Low point (water drop-out)
+L-08,C-04,6.8,Buried
+L-09,C-04,7.9,"Above ground, elevated rack"
+L-10,C-04,8.5,"Above ground, insulated"
+L-11,C-04,9.2,Buried
+L-12,C-04,9.8,Receiver / above ground

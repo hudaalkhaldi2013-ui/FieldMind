@@ -1,0 +1,3 @@
+probe_id,location_id,type,vendor_certificate_id,certificate_expiry
+ER-07,L-07,ER,CERT-ER-7741,2027-01-31
+ER-02,L-02,ER,CERT-ER-7702,2026-11-30

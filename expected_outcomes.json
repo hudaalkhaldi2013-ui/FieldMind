@@ -1,0 +1,50 @@
+{
+  "note": "Synthetic data for the FieldMind MVP. Thresholds are team assumptions to validate with engineers.",
+  "rules": {
+    "source_conflict": "rates differ by > 25% from UT -> flag and review (demo assumption)",
+    "mechanism": "crack-like ILI or high stress -> Path B referral, no remaining life; water drop-out without bacteria sampling -> MIC not excluded -> sampling",
+    "remaining_life": "(t_min_verified - t_min_required) / governing_rate, Path A only",
+    "warning": "remaining_life < years to next planned inspection",
+    "risk": "PoF High if warning; CoF High for 24-inch crude -> High (simplified matrix)"
+  },
+  "cases": [
+    {
+      "location_id": "L-07",
+      "t_min_verified_mm": 6.2,
+      "rates": {
+        "UT": 0.45,
+        "ER": 0.48,
+        "coupon": 1.2
+      },
+      "coupon": "CP-07B flagged (exposure/handling) \u2013 not used",
+      "mechanism": "Path A wall loss; MIC not excluded -> sampling",
+      "remaining_life_years": 3.8,
+      "years_to_inspection": 4.0,
+      "warning": true,
+      "risk": "High",
+      "recommended": [
+        "A",
+        "B"
+      ],
+      "request": {
+        "id": "FM-2026-0147",
+        "action": "Additional UT",
+        "cost_sar": 11250,
+        "priority": "Engineering review",
+        "status": "Awaiting engineer approval"
+      }
+    },
+    {
+      "location_id": "L-03",
+      "mechanism": "Path B: crack-like indication (F-042) -> specialist referral (SCC / FFS); no remaining life"
+    },
+    {
+      "location_id": "L-10",
+      "mechanism": "External; CUI sensor moisture rising since Nov-2025 + jacket damage -> monitor, inspect at next opportunity"
+    },
+    {
+      "location_id": "others",
+      "result": "No warning"
+    }
+  ]
+}

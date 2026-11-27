@@ -1,0 +1,6 @@
+contract_id,asset_id,kind,contractor,scope,covers_options,start_date,end_date
+WAR-C04-2024,C-04,warranty,Gulf Pipe Coating Co. (synthetic),Coating and sleeve-repair warranty after the 2024 repair,C,2024-07-01,2027-06-30
+WAR-C07-2021,C-07,warranty,Eastern Pipeline Services (synthetic),Repair and replacement warranty after the 2021 project,C;D,2021-01-01,2025-12-31
+WAR-T03-2020,T-03,warranty,Desert Integrity Contractors (synthetic),Local repair warranty,C,2020-09-01,2024-08-31
+WAR-P04-2023,P-04,warranty,Gulf Pipe Coating Co. (synthetic),Repair and replacement warranty,C;D,2023-04-01,2027-03-31
+SVC-C01-2025,C-01,service,Chem Treat Arabia (synthetic),Service contract: inhibitor and cleaning-pig programme,B,2025-01-01,2028-12-31

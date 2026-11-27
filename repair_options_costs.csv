@@ -1,0 +1,5 @@
+option,action,indicative_cost_sar,typical_lead_time_days,basis
+A,Additional UT / PIG verification within 3 months,11250,30,Synthetic estimate
+B,Prevention: cleaning pig + inhibitor / biocide review,95000,45,Synthetic estimate
+C,Local repair (sleeve),350000,60,Synthetic estimate
+D,Segment replacement (100 m),1200000,120,Synthetic estimate

@@ -1,0 +1,21 @@
+{
+  "note": "Mock SAP PM notification \u2013 created ONLY after engineer approval; no real SAP connection.",
+  "example": {
+    "request_id": "FM-2026-0147",
+    "asset": "C-04",
+    "location": "L-07 (KP 7.4)",
+    "action": "Additional UT / PIG verification",
+    "option": "A (+B prevention)",
+    "estimated_cost_sar": 11250,
+    "priority": "Engineering review",
+    "remaining_life_years": 3.8,
+    "evidence": [
+      "ut_grid_readings.csv L-07 2026-03-14 min 6.2 mm",
+      "er_probe_readings.csv ER-07 ~0.48 mm/yr",
+      "coupon_results.csv CP-07B flagged",
+      "pig_ili_features.csv F-118"
+    ],
+    "approved_by": "",
+    "status": "Awaiting engineer approval"
+  }
+}

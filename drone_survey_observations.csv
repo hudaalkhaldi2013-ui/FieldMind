@@ -1,0 +1,4 @@
+survey_date,location_id,system,observation,severity
+2025-11-02,L-09,Drone thermal/visual,Coating damage on support,Low
+2025-11-02,L-10,Drone thermal/visual,"Jacket seam open, possible water ingress",Medium
+2026-01-20,L-09,FalconScan-style UT crawler,"Min 8.71 mm, 360 deg scan, coverage 98%",Low

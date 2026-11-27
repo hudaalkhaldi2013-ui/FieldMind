@@ -1,0 +1,4 @@
+location_id,water_dropout_expected,bacteria_sampling,stress_concentration,indicator_summary
+L-07,Yes,Not sampled,No,Internal wall loss at 6:00; MIC cannot be excluded without sampling
+L-03,No,Not sampled,Yes (bend),"Crack-like ILI indication: cracking path, no remaining-life shortcut"
+L-10,No,N/A,No,External; insulated with jacket damage: monitor CUI

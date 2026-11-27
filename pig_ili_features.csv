@@ -1,0 +1,5 @@
+run_date,feature_id,kp_in_segment_km,location_id,feature_type,depth_pct_wall,length_mm,clock_position,orientation,comment
+2024-10-05,F-118,6.07,L-07,Metal loss (internal),34,180,6:00,Internal,Cluster at low point
+2024-10-05,F-119,6.09,L-07,Metal loss (internal),28,120,5:30,Internal,
+2024-10-05,F-042,2.62,L-03,Crack-like indication,,95,3:00,External,Axial; near high-stress bend – specialist review
+2024-10-05,F-201,8.52,L-10,Metal loss (external),12,60,12:00,External,Insulated section
